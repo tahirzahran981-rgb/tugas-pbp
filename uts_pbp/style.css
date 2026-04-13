@@ -1,0 +1,131 @@
+
+body {
+    background-color: #bca15f; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: linear-gradient(135deg, #0b343f, #155e75); 
+    color: #ffffff;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+.container {
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
+    gap: 40px;             
+    padding: 40px;
+    flex-wrap: wrap;        
+    
+}
+
+.form-box {
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+}
+
+.judul-form {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.5rem;
+    border-left: 5px solid #083150;
+    padding-left: 10px;
+    background-color: #ccc;
+}
+
+
+.isi-form {
+    background-color: #c3d314;
+    color: rgb(13, 11, 11);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 5px 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.isi-form h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #000000;
+}
+
+/* 7. TOMBOL */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #0a46df;
+    color: #d1e1d4;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s; /* Efek halus saat disentuh */
+}
+
+button:hover {
+    background-color: #215079; 
+}
+
+.table-box {
+    flex: 1;
+    min-width: 350px;
+}
+
+.table-box h3 {
+     margin-bottom: 15px;
+    color: #333;
+    font-size: 1.5rem;
+    border-left: 5px solid #083150; 
+    padding-left: 10px;
+    background-color: #ccc;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+th {
+    background-color: #0b343f;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f1f1f1; /* Efek highlight saat baris tabel disorot */
+}
